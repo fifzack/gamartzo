@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zon Muzik Saya</title>
+    <style>
+        /* Gaya CSS untuk nampak 'cool' */
+        body {
+            background-color: #121212; /* Warna gelap ala Spotify */
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 { color: #1DB954; } /* Warna hijau ikonik muzik */
+
+        .card {
+            background: #1e1e1e;
+            border-radius: 15px;
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 400px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+        }
+
+        .btn {
+            background-color: #1DB954;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎧 Zon Hiburan</h1>
+    <p>Selamat datang ke playlist pilihan saya.</p>
+
+    <div class="card">
+        <h3>Lagu Trending Sekarang</h3>
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <p>Lagu ni memang layan kalau dengar waktu malam.</p>
+    </div>
+
+    <div class="card">
+        <h3>Playlist Spotify</h3>
+        <p>Klik butang bawah untuk dengar di Spotify:</p>
+        <a href="https://open.spotify.com" class="btn">Buka Spotify</a>
+    </div>
+
+    <footer>
+        <p>© 2024 Dibuat oleh [Nama Anda]</p>
+    </footer>
+
+</body>
+</html>
